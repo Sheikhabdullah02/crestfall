@@ -1,4 +1,4 @@
-# Crestfall
+# Crestfall: a car suspension simulation in MATLAB
 
 A MATLAB model of a rally car driving over a crest, used to find suspension settings that land flatter. It includes the moments when the tyres leave the ground.
 
